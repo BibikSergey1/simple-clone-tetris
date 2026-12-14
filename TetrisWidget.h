@@ -46,7 +46,7 @@ private:
     static const int BOARD_WIDTH = 10;
     static const int BOARD_HEIGHT = 20;
     static const int CELL_SIZE = 30;
-    static const int NEXT_PREVIEW_SIZE = 4; // Размер превью следующей фигуры
+    static const int NEXT_PREVIEW_SIZE = 4;
     static const int MAX_HIGH_SCORES = 5;
 
     QVector<QVector<int>> board;
@@ -58,8 +58,8 @@ private:
     QVector<int> highScores;
     bool gameRunning;
     bool gameStarted;
+    bool gamePaused;
 
-    // Tetromino shapes
     const QVector<QVector<QVector<int>>> tetrominoes = {
         // I
         {{1, 1, 1, 1}},
